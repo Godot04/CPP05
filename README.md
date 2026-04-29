@@ -21,9 +21,9 @@ This repository contains exercises that implement a small "bureaucracy" system i
 - `ex00/`
   - Implements the `Bureaucrat` class (grades, increment/decrement) and basic exception handling for invalid grades. Builds a small test program.
 - `ex01/`
-  - Introduces the `Form` (or `AForm`) abstract base class and concrete forms that require signing and execution with grade checks.
+  - Introduces the `Form` abstract base class and concrete forms that require signing and execution with grade checks.
 - `ex02/`
-  - Adds concrete form implementations: `ShruberryCreationForm`, `RobotomyRequestForm`, `PresidentialPardonForm` (or similarly named), each with specific `execute()` behavior.
+  - Adds concrete form implementations: `ShruberryCreationForm`, `RobotomyRequestForm`, `PresidentialPardonForm`, each with specific `execute()` behavior.
 - `ex03/`
   - Implements an `Intern` class that can create specific `Form` objects by name (factory pattern) and a demo program that ties together `Intern`, `Bureaucrat`, and the forms.
 
@@ -74,8 +74,6 @@ cd ex03
 make
 ./Home_shrubbery
 ```
-
-Adjust the executable name to match the one produced by the Makefile in the exercise.
 
 ## Author
 
